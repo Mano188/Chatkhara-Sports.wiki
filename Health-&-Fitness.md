@@ -1,0 +1,2 @@
+The [Female Bodybuilders](https://chatkharasports.com/female-bodybuilders/)world, like that of the male bodybuilders, is governed by strict rules of diet, exercise, and physique. What is unique about women’s bodybuilding is that in addition to massive muscle growth, they are expected to maintain a curvy figure and large breast size.
+![](https://chatkharasports.com/wp-content/uploads/2022/01/top-10-best-female-bodybuilders-of-all-time-11-e1641655602483.jpeg)
